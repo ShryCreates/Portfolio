@@ -178,7 +178,7 @@ export function Hero() {
               transition={{ delay: 0.75, duration: 0.5 }}
             >
               {[
-                { value: "8.36/10",  label: "CPI · 5 Semesters"               },
+                { value: "8.41/10",  label: "CPI · 6 Semesters"               },
                 { value: "3",     label: "Featured Projects"  },
                 { value: "SIH 2025",   label: "National Finalist"  },
               ].map((stat, i) => (
@@ -277,7 +277,7 @@ export function Hero() {
                 animate={{ y: [0, -5, 0] }}
                 transition={{ duration: 3.5, repeat: Infinity, ease: "easeInOut", delay: 1 }}
               >
-                8.36 CPI
+                8.41 CPI
               </motion.div>
 
               {/* Decorative stars */}
