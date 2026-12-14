@@ -9,7 +9,7 @@ const Star = ({ size = 18, className = "" }: { size?: number; className?: string
 
 const stats = [
   { value: "5+",     label: "Projects & Applications"      },
-  { value: "8.36",   label: "CPI Score"            },
+  { value: "8.41",   label: "CPI Score"            },
   { value: "6+",     label: "Achievements & Certifications"         },
   { value: "2027",   label: "Graduating Year"      },
 ];
@@ -107,7 +107,7 @@ export function About() {
                   <h4 className="text-sm font-semibold text-gray-300 mb-1">Sagar Institute of Research and Technology, Bhopal</h4>
                   <p className="text-sm text-[#9A9A9A] mb-2">2023 – 2027</p>
                   <span className="inline-block px-3 py-1 bg-[#F26522]/20 text-[#F26522] text-xs font-bold rounded-full border border-[#F26522]/30">
-                    CPI: 8.36/10
+                    CPI: 8.41/10
                   </span>
                 </div>
               </div>
